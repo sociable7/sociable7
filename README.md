@@ -31,6 +31,7 @@ I’m passionate about building **software, web applications and AI-driven solut
 ## 🔗 Connect With Me
 
 - 🌐 **TensorPage:** https://tensorpage.com
+- 🌐 **EverydayHomeWellness:** https://everydayhomewellness.com
 - 💼 **LinkedIn:** https://www.linkedin.com/in/mary-kiani
 
 ---
