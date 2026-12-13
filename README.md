@@ -39,16 +39,18 @@ I’m passionate about building **software, web applications and AI-driven solut
 ## 🛠️ Tech Stack
 
 **Web Development**
-- Python (Django, Flask)
-- JavaScript (React, Node.js)
-- PHP
+- Python, Automation
+- Back End, Django(Django, Flask)
+- REST & GraphQL APIs
+- DRF
+- Authentication & Authorization
+  
+- Front End, JavaScript (Next.js, React, Node.js)
 - HTML & CSS
 - Tailwind CSS & Bootstrap
-- REST & GraphQL APIs
-- SQL & PostgreSQL
-- Authentication & Web Security
-- WordPress & Bricks Builder
-- Theme & Plugin Development
+
+- Database, SQL & PostgreSQL
+- Web Security & Maintenance
 
 **Machine Learning / Deep Learning**
 - TensorFlow & Keras
